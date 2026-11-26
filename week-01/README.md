@@ -2,8 +2,8 @@
 # Week 01 – Weekly Practice Log
 
 ## Topics Covered
-- 
-- 
+- C basic introductions.
+- Ics c problems
 - 
 
 ## Practice Summary
