@@ -10,8 +10,8 @@ Welcome to my programming practice repository!
 - **Section:O**
 - **Course:** CSE 1112
 - **Course Title:** Structured Programming Language Laboratory
-- **Trimester:**
-- **Instructor:**
+- **Trimester:Fall26**
+- **Instructor:Hamidu Hasan sonet**
 
 ## About This Repository
 
