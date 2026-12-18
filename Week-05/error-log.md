@@ -4,7 +4,7 @@
 | Problem | What Went Wrong? | How I Fixed It |
 |---|---|---|---|
 | put scanf in function | can't provide the exact output | Replaced the scanf into body part in no return function |
-| | | |
+|---|---|---|
 | | | |
 
 
