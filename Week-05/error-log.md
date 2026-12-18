@@ -3,9 +3,7 @@
 
 | Problem | Error Type | What Went Wrong? | How I Fixed It |
 |---|---|---|---|
-| | Syntax | | |
-| | Logical | | |
-| | Runtime | | |
+
 
 ## My Most Important Mistake:
 
