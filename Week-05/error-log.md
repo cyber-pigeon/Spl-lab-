@@ -1,11 +1,11 @@
 
 # Week 05 – Error Log
 
-| Problem | Error Type | What Went Wrong? | How I Fixed It |
+| Problem | What Went Wrong? | How I Fixed It |
 |---|---|---|---|
-| | Syntax | | |
-| | Logical | | |
-| | Runtime | | |
+|put scanf in function| can't provide the exact output | Replaced the scanf into body part in no return function|
+| | | |
+| | | |
 
 
 ## My Most Important Mistake:
