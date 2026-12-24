@@ -4,13 +4,13 @@
 | Week | Practice | Error Log | Reflection |
 |---|---|---|---|
 | Week 01 | [Basic C problem from ICS] | [ ] | [ ] |
-| Week 02 | [ ] | [ ] | [ ] |
-| Week 03 | [ ] | [ ] | [ ] |
-| Week 04 | [ ] | [ ] | [ ] |
-| Week 05 | [ ] | [ ] | [ ] |
-| Week 06 | [ ] | [ ] | [ ] |
-| Week 07 | [ ] | [ ] | [ ] |
-| Week 08 | [ ] | [ ] | [ ] |
+| Week 02 | [Functions in C] | [ ] | [ ] |
+| Week 03 | [CT-01(on functions)] | [ ] | [ ] |
+| Week 04 | [Array in C] | [ ] | [ ] |
+| Week 05 | [Srings in C] | [ ] | [ ] |
+| Week 06 | [Mid term(On function,array,strings)] | [ ] | [ ] |
+| Week 07 | [Practiced strings] | [ ] | [ ] |
+| Week 08 | [CT-02(On strings)] | [ ] | [ ] |
 | Week 09 | [ ] | [ ] | [ ] |
 | Week 10 | [ ] | [ ] | [ ] |
 | Week 11 | [ ] | [ ] | [ ] |
