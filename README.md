@@ -11,7 +11,7 @@ Welcome to my programming practice repository!
 - **Course:** CSE 1112
 - **Course Title:** Structured Programming Language Laboratory
 - **Trimester:Fall26**
-- **Instructor:Hamidu Hasan sonet**
+- **Instructor:Hamudi Hasan sonet**
 
 ## About This Repository
 
