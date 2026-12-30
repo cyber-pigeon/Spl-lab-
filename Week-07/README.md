@@ -3,7 +3,7 @@
 ## Topics Covered:
 - Strings basic introductions.
 - Strings c problems
-- 
+  
 
 
 
