@@ -3,7 +3,7 @@
 ## Topics Covered:
 - Array basic introductions.
 - Array c problems
-- 
+  
 
 
 
