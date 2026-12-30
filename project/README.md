@@ -15,8 +15,8 @@ The purpose of this project is to apply the C programming concepts learned throu
 | Student Name |MD. Rifat Shariar Fahim|
 | Student ID |0112620489|
 | Section | O |
-| GitHub Username | |
-| Project Title | |
+| GitHub Username |cyber-pigeon|
+| Project Title |HUMANITYLINK-Global Humanitarian Donation & Aid Management|
 
 ---
 
