@@ -11,7 +11,7 @@
 | Week 06 | [Mid term(On function,array,strings)] | [ ] | [ ] |
 | Week 07 | [Practiced strings] | [ ] | [ ] |
 | Week 08 | [CT-02(On strings)] | [ ] | [ ] |
-| Week 09 | [ ] | [ ] | [ ] |
+| Week 09 | [Structures in C] | [ ] | [ ] |
 | Week 10 | [ ] | [ ] | [ ] |
 | Week 11 | [ ] | [ ] | [ ] |
 | Week 12 | [ ] | [ ] | [ ] |
